@@ -1,0 +1,6 @@
+name = input("ENTER YOUR NAME : ")
+age = input("ENTER YOUR AGE : ")
+
+print("HELLO!", name)
+print("YOU ARE", age, "YEAR OLD.")
+print("WELCOME! HAVE A GREAT DAY")
